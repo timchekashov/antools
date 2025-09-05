@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <link rel="icon" type="image/png" href="./img/antools-icon.png">
+    <title>Antools</title>
 </head>
 
 <body>
@@ -30,30 +31,491 @@
     </header>
     <main>
         <section class="tools">
-            <div class="tools_box">
-                <h1 class="tools_box--title">
-                    Awesome tools for Designer & Developer<span class="tools_box--title_span">.</span>
-                </h1>
-                <p class="tools_box--text">
-                    Antool is a web collection of information on paid or free Design and
-                    Development tools
-                </p>
-                <div class="tools_box--search">
-                    <div class="tools_box--search--div">
-                        <img src="./img/antools-magglass.svg" alt="magnifiying glass">
-                        <input class="tools_box--search--box--div--input" type="text"
-                            placeholder="find more than 430+ tools...">
-                        <button class="tools_box--search--div--button">Search</button>
+            <div class="tools_container">
+                <div class="tools_box">
+                    <h1 class="tools_box--title">
+                        Awesome tools for Designer & Developer<span class="tools_box--title_span">.</span>
+                    </h1>
+                    <p class="tools_box--text">
+                        Antool is a web collection of information on paid or free Design and
+                        Development tools
+                    </p>
+                    <div class="tools_box--search">
+                        <div class="tools_box--search--div">
+                            <img src="./img/antools-magglass.svg" alt="magnifiying glass">
+                            <input class="tools_box--search--box--div--input" type="text"
+                                placeholder="find more than 430+ tools...">
+                            <button class="tools_box--search--div--button">Search</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="tools_socialnetworks">
+                    <img class="tools_socialnetworks--fasebook" src="./img/antools-fasebook.svg" alt="fasebook logo">
+                    <img class="tools_socialnetworks--instagram" src="./img/antools-instagram.svg" alt="instagram logo">
+                    <img class="tools_socialnetworks--twiter" src="./img/antools-twiter.svg" alt="twiter logo">
+                </div>
+            </div>
+        </section>
+        <section class="popular">
+            <div class="popular_container">
+                <div class="popular_container--info">
+                    <h2 class="popular_container--info--title">Most Popular Tools</h2>
+                    <p class="popular_container--info--text">
+                        Tools for the best Designers and Developers most popularly used in the world
+                    </p>
+                </div>
+                <div class="popular_container--row1">
+                    <div class="popular_container--row1--card">
+                        <div class="popular_container--row1--card--container"></div>
+                        <div class="popular_container--row1--container--card--box1">
+                            <img src="./img/antools-figma.svg" alt="Figma logo">
+                            <div class="popular_container--row1--card--container--box1--brand">
+                                <h3 class="popular_container--row1--card--container--box1--brand--title">FIGMA</h3>
+                                <p class="popular_container--row1--card--container--box1--brand--subtitle">Free</p>
+                            </div>
+                        </div>
+                        <p class="popular_container--row1--card--container--text">Lorem ipsum dolor sit amet,
+                            consectetur
+                            adipiscing elit.</p>
+                        <div class="popular_container--row1--card--container--box2">
+                            <div class="popular_container--row1--card--container--box2--svg">
+                                <div class="popular_container--row1--card--container--box2--svg--background">
+                                    <svg class="popular_container--row1--card--container--box2--svg--background--heart"
+                                        width="26" height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M18.8333 0.25C16.3833 0.25 14.225 1.475 13 3.4C11.775 1.475 9.61667 0.25 7.16667 0.25C3.31667 0.25 0.166672 3.4 0.166672 7.25C0.166672 14.1917 13 21.25 13 21.25C13 21.25 25.8333 14.25 25.8333 7.25C25.8333 3.4 22.6833 0.25 18.8333 0.25Z" />
+                                    </svg>
+                                </div>
+                                <svg class="popular_container--row1--card--container--box2--svg--folder" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.5 12.25H14.25V11C14.25 10.6685 14.1183 10.3505 13.8839 10.1161C13.6495 9.8817 13.3315 9.75 13 9.75C12.6685 9.75 12.3505 9.8817 12.1161 10.1161C11.8817 10.3505 11.75 10.6685 11.75 11V12.25H10.5C10.1685 12.25 9.85054 12.3817 9.61612 12.6161C9.3817 12.8505 9.25 13.1685 9.25 13.5C9.25 13.8315 9.3817 14.1495 9.61612 14.3839C9.85054 14.6183 10.1685 14.75 10.5 14.75H11.75V16C11.75 16.3315 11.8817 16.6495 12.1161 16.8839C12.3505 17.1183 12.6685 17.25 13 17.25C13.3315 17.25 13.6495 17.1183 13.8839 16.8839C14.1183 16.6495 14.25 16.3315 14.25 16V14.75H15.5C15.8315 14.75 16.1495 14.6183 16.3839 14.3839C16.6183 14.1495 16.75 13.8315 16.75 13.5C16.75 13.1685 16.6183 12.8505 16.3839 12.6161C16.1495 12.3817 15.8315 12.25 15.5 12.25Z" />
+                                    <path
+                                        d="M22.375 4.81249H13.625L10.3375 0.837489C10.2212 0.694097 10.0745 0.578254 9.90812 0.498286C9.7417 0.418318 9.55963 0.37621 9.375 0.374989H3.625C2.80826 0.364962 2.02083 0.678982 1.43512 1.24829C0.849416 1.8176 0.513166 2.59579 0.5 3.41249V18.5875C0.513166 19.4042 0.849416 20.1824 1.43512 20.7517C2.02083 21.321 2.80826 21.635 3.625 21.625H22.375C23.1917 21.635 23.9792 21.321 24.5649 20.7517C25.1506 20.1824 25.4868 19.4042 25.5 18.5875V7.84999C25.4868 7.03329 25.1506 6.2551 24.5649 5.68579C23.9792 5.11648 23.1917 4.80246 22.375 4.81249ZM23 18.5625C22.9953 18.6392 22.9753 18.7142 22.9411 18.783C22.9069 18.8518 22.8593 18.9131 22.801 18.9632C22.7427 19.0133 22.675 19.0512 22.6019 19.0747C22.5287 19.0982 22.4515 19.1068 22.375 19.1H3.625C3.54846 19.1068 3.47132 19.0982 3.39815 19.0747C3.32498 19.0512 3.25726 19.0133 3.199 18.9632C3.14073 18.9131 3.0931 18.8518 3.05892 18.783C3.02474 18.7142 3.00471 18.6392 3 18.5625V3.41249C3.00471 3.33578 3.02474 3.2608 3.05892 3.19197C3.0931 3.12315 3.14073 3.06187 3.199 3.01176C3.25726 2.96165 3.32498 2.92373 3.39815 2.90024C3.47132 2.87675 3.54846 2.86816 3.625 2.87499H8.7875L12.0375 6.84999C12.1538 6.99338 12.3005 7.10922 12.4669 7.18919C12.6333 7.26916 12.8154 7.31127 13 7.31249H22.375C22.4515 7.30566 22.5287 7.31425 22.6019 7.33774C22.675 7.36123 22.7427 7.39915 22.801 7.44926C22.8593 7.49937 22.9069 7.56065 22.9411 7.62948C22.9753 7.6983 22.9953 7.77328 23 7.84999V18.5625Z" />
+                                </svg>
+                            </div>
+                            <button class="popular_container--row1--card--container--box2--button">Visit</button>
+                        </div>
+                    </div>
+                    <div class="popular_container--row1--card">
+                        <div class="popular_container--row1--card--container"></div>
+                        <div class="popular_container--row1--container--card--box1">
+                            <img src="./img/antools-skech.svg" alt="skech logo">
+                            <div class="popular_container--row1--card--container--box1--brand">
+                                <h3 class="popular_container--row1--card--container--box1--brand--title">Sketch</h3>
+                                <p class="popular_container--row1--card--container--box1--brand--subtitle">Trial & Paid
+                                </p>
+                            </div>
+                        </div>
+                        <p class="popular_container--row1--card--container--text">Lorem ipsum dolor sit amet,
+                            consectetur
+                            adipiscing elit.</p>
+                        <div class="popular_container--row1--card--container--box2">
+                            <div class="popular_container--row1--card--container--box2--svg">
+                                <div class="popular_container--row1--card--container--box2--svg--background">
+                                    <svg class="popular_container--row1--card--container--box2--svg--background--heart"
+                                        width="26" height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M18.8333 0.25C16.3833 0.25 14.225 1.475 13 3.4C11.775 1.475 9.61667 0.25 7.16667 0.25C3.31667 0.25 0.166672 3.4 0.166672 7.25C0.166672 14.1917 13 21.25 13 21.25C13 21.25 25.8333 14.25 25.8333 7.25C25.8333 3.4 22.6833 0.25 18.8333 0.25Z" />
+                                    </svg>
+                                </div>
+                                <svg class="popular_container--row1--card--container--box2--svg--folder" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.5 12.25H14.25V11C14.25 10.6685 14.1183 10.3505 13.8839 10.1161C13.6495 9.8817 13.3315 9.75 13 9.75C12.6685 9.75 12.3505 9.8817 12.1161 10.1161C11.8817 10.3505 11.75 10.6685 11.75 11V12.25H10.5C10.1685 12.25 9.85054 12.3817 9.61612 12.6161C9.3817 12.8505 9.25 13.1685 9.25 13.5C9.25 13.8315 9.3817 14.1495 9.61612 14.3839C9.85054 14.6183 10.1685 14.75 10.5 14.75H11.75V16C11.75 16.3315 11.8817 16.6495 12.1161 16.8839C12.3505 17.1183 12.6685 17.25 13 17.25C13.3315 17.25 13.6495 17.1183 13.8839 16.8839C14.1183 16.6495 14.25 16.3315 14.25 16V14.75H15.5C15.8315 14.75 16.1495 14.6183 16.3839 14.3839C16.6183 14.1495 16.75 13.8315 16.75 13.5C16.75 13.1685 16.6183 12.8505 16.3839 12.6161C16.1495 12.3817 15.8315 12.25 15.5 12.25Z" />
+                                    <path
+                                        d="M22.375 4.81249H13.625L10.3375 0.837489C10.2212 0.694097 10.0745 0.578254 9.90812 0.498286C9.7417 0.418318 9.55963 0.37621 9.375 0.374989H3.625C2.80826 0.364962 2.02083 0.678982 1.43512 1.24829C0.849416 1.8176 0.513166 2.59579 0.5 3.41249V18.5875C0.513166 19.4042 0.849416 20.1824 1.43512 20.7517C2.02083 21.321 2.80826 21.635 3.625 21.625H22.375C23.1917 21.635 23.9792 21.321 24.5649 20.7517C25.1506 20.1824 25.4868 19.4042 25.5 18.5875V7.84999C25.4868 7.03329 25.1506 6.2551 24.5649 5.68579C23.9792 5.11648 23.1917 4.80246 22.375 4.81249ZM23 18.5625C22.9953 18.6392 22.9753 18.7142 22.9411 18.783C22.9069 18.8518 22.8593 18.9131 22.801 18.9632C22.7427 19.0133 22.675 19.0512 22.6019 19.0747C22.5287 19.0982 22.4515 19.1068 22.375 19.1H3.625C3.54846 19.1068 3.47132 19.0982 3.39815 19.0747C3.32498 19.0512 3.25726 19.0133 3.199 18.9632C3.14073 18.9131 3.0931 18.8518 3.05892 18.783C3.02474 18.7142 3.00471 18.6392 3 18.5625V3.41249C3.00471 3.33578 3.02474 3.2608 3.05892 3.19197C3.0931 3.12315 3.14073 3.06187 3.199 3.01176C3.25726 2.96165 3.32498 2.92373 3.39815 2.90024C3.47132 2.87675 3.54846 2.86816 3.625 2.87499H8.7875L12.0375 6.84999C12.1538 6.99338 12.3005 7.10922 12.4669 7.18919C12.6333 7.26916 12.8154 7.31127 13 7.31249H22.375C22.4515 7.30566 22.5287 7.31425 22.6019 7.33774C22.675 7.36123 22.7427 7.39915 22.801 7.44926C22.8593 7.49937 22.9069 7.56065 22.9411 7.62948C22.9753 7.6983 22.9953 7.77328 23 7.84999V18.5625Z" />
+                                </svg>
+                            </div>
+                            <button class="popular_container--row1--card--container--box2--button">Visit</button>
+                        </div>
+                    </div>
+                    <div class="popular_container--row1--card">
+                        <div class="popular_container--row1--card--container"></div>
+                        <div class="popular_container--row1--container--card--box1">
+                            <img src="./img/antools-vscode.svg" alt="Visual Studio Code logo">
+                            <div class="popular_container--row1--card--container--box1--brand">
+                                <h3 class="popular_container--row1--card--container--box1--brand--title">Visual Studio
+                                    Code</h3>
+                                <p class="popular_container--row1--card--container--box1--brand--subtitle">Free</p>
+                            </div>
+                        </div>
+                        <p class="popular_container--row1--card--container--text">Lorem ipsum dolor sit amet,
+                            consectetur
+                            adipiscing elit.</p>
+                        <div class="popular_container--row1--card--container--box2">
+                            <div class="popular_container--row1--card--container--box2--svg">
+                                <div class="popular_container--row1--card--container--box2--svg--background">
+                                    <svg class="popular_container--row1--card--container--box2--svg--background--heart"
+                                        width="26" height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M18.8333 0.25C16.3833 0.25 14.225 1.475 13 3.4C11.775 1.475 9.61667 0.25 7.16667 0.25C3.31667 0.25 0.166672 3.4 0.166672 7.25C0.166672 14.1917 13 21.25 13 21.25C13 21.25 25.8333 14.25 25.8333 7.25C25.8333 3.4 22.6833 0.25 18.8333 0.25Z" />
+                                    </svg>
+                                </div>
+                                <svg class="popular_container--row1--card--container--box2--svg--folder" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.5 12.25H14.25V11C14.25 10.6685 14.1183 10.3505 13.8839 10.1161C13.6495 9.8817 13.3315 9.75 13 9.75C12.6685 9.75 12.3505 9.8817 12.1161 10.1161C11.8817 10.3505 11.75 10.6685 11.75 11V12.25H10.5C10.1685 12.25 9.85054 12.3817 9.61612 12.6161C9.3817 12.8505 9.25 13.1685 9.25 13.5C9.25 13.8315 9.3817 14.1495 9.61612 14.3839C9.85054 14.6183 10.1685 14.75 10.5 14.75H11.75V16C11.75 16.3315 11.8817 16.6495 12.1161 16.8839C12.3505 17.1183 12.6685 17.25 13 17.25C13.3315 17.25 13.6495 17.1183 13.8839 16.8839C14.1183 16.6495 14.25 16.3315 14.25 16V14.75H15.5C15.8315 14.75 16.1495 14.6183 16.3839 14.3839C16.6183 14.1495 16.75 13.8315 16.75 13.5C16.75 13.1685 16.6183 12.8505 16.3839 12.6161C16.1495 12.3817 15.8315 12.25 15.5 12.25Z" />
+                                    <path
+                                        d="M22.375 4.81249H13.625L10.3375 0.837489C10.2212 0.694097 10.0745 0.578254 9.90812 0.498286C9.7417 0.418318 9.55963 0.37621 9.375 0.374989H3.625C2.80826 0.364962 2.02083 0.678982 1.43512 1.24829C0.849416 1.8176 0.513166 2.59579 0.5 3.41249V18.5875C0.513166 19.4042 0.849416 20.1824 1.43512 20.7517C2.02083 21.321 2.80826 21.635 3.625 21.625H22.375C23.1917 21.635 23.9792 21.321 24.5649 20.7517C25.1506 20.1824 25.4868 19.4042 25.5 18.5875V7.84999C25.4868 7.03329 25.1506 6.2551 24.5649 5.68579C23.9792 5.11648 23.1917 4.80246 22.375 4.81249ZM23 18.5625C22.9953 18.6392 22.9753 18.7142 22.9411 18.783C22.9069 18.8518 22.8593 18.9131 22.801 18.9632C22.7427 19.0133 22.675 19.0512 22.6019 19.0747C22.5287 19.0982 22.4515 19.1068 22.375 19.1H3.625C3.54846 19.1068 3.47132 19.0982 3.39815 19.0747C3.32498 19.0512 3.25726 19.0133 3.199 18.9632C3.14073 18.9131 3.0931 18.8518 3.05892 18.783C3.02474 18.7142 3.00471 18.6392 3 18.5625V3.41249C3.00471 3.33578 3.02474 3.2608 3.05892 3.19197C3.0931 3.12315 3.14073 3.06187 3.199 3.01176C3.25726 2.96165 3.32498 2.92373 3.39815 2.90024C3.47132 2.87675 3.54846 2.86816 3.625 2.87499H8.7875L12.0375 6.84999C12.1538 6.99338 12.3005 7.10922 12.4669 7.18919C12.6333 7.26916 12.8154 7.31127 13 7.31249H22.375C22.4515 7.30566 22.5287 7.31425 22.6019 7.33774C22.675 7.36123 22.7427 7.39915 22.801 7.44926C22.8593 7.49937 22.9069 7.56065 22.9411 7.62948C22.9753 7.6983 22.9953 7.77328 23 7.84999V18.5625Z" />
+                                </svg>
+                            </div>
+                            <button class="popular_container--row1--card--container--box2--button">Visit</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="popular_container--row1">
+                    <div class="popular_container--row1--card">
+                        <div class="popular_container--row1--card--container"></div>
+                        <div class="popular_container--row1--container--card--box1">
+                            <img src="./img/antools-notion.svg" alt="Notion logo">
+                            <div class="popular_container--row1--card--container--box1--brand">
+                                <h3 class="popular_container--row1--card--container--box1--brand--title">Notion</h3>
+                                <p class="popular_container--row1--card--container--box1--brand--subtitle">Free & Paid
+                                </p>
+                            </div>
+                        </div>
+                        <p class="popular_container--row1--card--container--text">Lorem ipsum dolor sit amet,
+                            consectetur
+                            adipiscing elit.</p>
+                        <div class="popular_container--row1--card--container--box2">
+                            <div class="popular_container--row1--card--container--box2--svg">
+                                <div class="popular_container--row1--card--container--box2--svg--background">
+                                    <svg class="popular_container--row1--card--container--box2--svg--background--heart"
+                                        width="26" height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M18.8333 0.25C16.3833 0.25 14.225 1.475 13 3.4C11.775 1.475 9.61667 0.25 7.16667 0.25C3.31667 0.25 0.166672 3.4 0.166672 7.25C0.166672 14.1917 13 21.25 13 21.25C13 21.25 25.8333 14.25 25.8333 7.25C25.8333 3.4 22.6833 0.25 18.8333 0.25Z" />
+                                    </svg>
+                                </div>
+                                <svg class="popular_container--row1--card--container--box2--svg--folder" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.5 12.25H14.25V11C14.25 10.6685 14.1183 10.3505 13.8839 10.1161C13.6495 9.8817 13.3315 9.75 13 9.75C12.6685 9.75 12.3505 9.8817 12.1161 10.1161C11.8817 10.3505 11.75 10.6685 11.75 11V12.25H10.5C10.1685 12.25 9.85054 12.3817 9.61612 12.6161C9.3817 12.8505 9.25 13.1685 9.25 13.5C9.25 13.8315 9.3817 14.1495 9.61612 14.3839C9.85054 14.6183 10.1685 14.75 10.5 14.75H11.75V16C11.75 16.3315 11.8817 16.6495 12.1161 16.8839C12.3505 17.1183 12.6685 17.25 13 17.25C13.3315 17.25 13.6495 17.1183 13.8839 16.8839C14.1183 16.6495 14.25 16.3315 14.25 16V14.75H15.5C15.8315 14.75 16.1495 14.6183 16.3839 14.3839C16.6183 14.1495 16.75 13.8315 16.75 13.5C16.75 13.1685 16.6183 12.8505 16.3839 12.6161C16.1495 12.3817 15.8315 12.25 15.5 12.25Z" />
+                                    <path
+                                        d="M22.375 4.81249H13.625L10.3375 0.837489C10.2212 0.694097 10.0745 0.578254 9.90812 0.498286C9.7417 0.418318 9.55963 0.37621 9.375 0.374989H3.625C2.80826 0.364962 2.02083 0.678982 1.43512 1.24829C0.849416 1.8176 0.513166 2.59579 0.5 3.41249V18.5875C0.513166 19.4042 0.849416 20.1824 1.43512 20.7517C2.02083 21.321 2.80826 21.635 3.625 21.625H22.375C23.1917 21.635 23.9792 21.321 24.5649 20.7517C25.1506 20.1824 25.4868 19.4042 25.5 18.5875V7.84999C25.4868 7.03329 25.1506 6.2551 24.5649 5.68579C23.9792 5.11648 23.1917 4.80246 22.375 4.81249ZM23 18.5625C22.9953 18.6392 22.9753 18.7142 22.9411 18.783C22.9069 18.8518 22.8593 18.9131 22.801 18.9632C22.7427 19.0133 22.675 19.0512 22.6019 19.0747C22.5287 19.0982 22.4515 19.1068 22.375 19.1H3.625C3.54846 19.1068 3.47132 19.0982 3.39815 19.0747C3.32498 19.0512 3.25726 19.0133 3.199 18.9632C3.14073 18.9131 3.0931 18.8518 3.05892 18.783C3.02474 18.7142 3.00471 18.6392 3 18.5625V3.41249C3.00471 3.33578 3.02474 3.2608 3.05892 3.19197C3.0931 3.12315 3.14073 3.06187 3.199 3.01176C3.25726 2.96165 3.32498 2.92373 3.39815 2.90024C3.47132 2.87675 3.54846 2.86816 3.625 2.87499H8.7875L12.0375 6.84999C12.1538 6.99338 12.3005 7.10922 12.4669 7.18919C12.6333 7.26916 12.8154 7.31127 13 7.31249H22.375C22.4515 7.30566 22.5287 7.31425 22.6019 7.33774C22.675 7.36123 22.7427 7.39915 22.801 7.44926C22.8593 7.49937 22.9069 7.56065 22.9411 7.62948C22.9753 7.6983 22.9953 7.77328 23 7.84999V18.5625Z" />
+                                </svg>
+                            </div>
+                            <button class="popular_container--row1--card--container--box2--button">Visit</button>
+                        </div>
+                    </div>
+                    <div class="popular_container--row1--card">
+                        <div class="popular_container--row1--card--container"></div>
+                        <div class="popular_container--row1--container--card--box1">
+                            <img src="./img/antools-slack.svg" alt="Slack logo">
+                            <div class="popular_container--row1--card--container--box1--brand">
+                                <h3 class="popular_container--row1--card--container--box1--brand--title">Slack</h3>
+                                <p class="popular_container--row1--card--container--box1--brand--subtitle">Free & Paid
+                                </p>
+                            </div>
+                        </div>
+                        <p class="popular_container--row1--card--container--text">Lorem ipsum dolor sit amet,
+                            consectetur
+                            adipiscing elit.</p>
+                        <div class="popular_container--row1--card--container--box2">
+                            <div class="popular_container--row1--card--container--box2--svg">
+                                <div class="popular_container--row1--card--container--box2--svg--background">
+                                    <svg class="popular_container--row1--card--container--box2--svg--background--heart"
+                                        width="26" height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M18.8333 0.25C16.3833 0.25 14.225 1.475 13 3.4C11.775 1.475 9.61667 0.25 7.16667 0.25C3.31667 0.25 0.166672 3.4 0.166672 7.25C0.166672 14.1917 13 21.25 13 21.25C13 21.25 25.8333 14.25 25.8333 7.25C25.8333 3.4 22.6833 0.25 18.8333 0.25Z" />
+                                    </svg>
+                                </div>
+                                <svg class="popular_container--row1--card--container--box2--svg--folder" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.5 12.25H14.25V11C14.25 10.6685 14.1183 10.3505 13.8839 10.1161C13.6495 9.8817 13.3315 9.75 13 9.75C12.6685 9.75 12.3505 9.8817 12.1161 10.1161C11.8817 10.3505 11.75 10.6685 11.75 11V12.25H10.5C10.1685 12.25 9.85054 12.3817 9.61612 12.6161C9.3817 12.8505 9.25 13.1685 9.25 13.5C9.25 13.8315 9.3817 14.1495 9.61612 14.3839C9.85054 14.6183 10.1685 14.75 10.5 14.75H11.75V16C11.75 16.3315 11.8817 16.6495 12.1161 16.8839C12.3505 17.1183 12.6685 17.25 13 17.25C13.3315 17.25 13.6495 17.1183 13.8839 16.8839C14.1183 16.6495 14.25 16.3315 14.25 16V14.75H15.5C15.8315 14.75 16.1495 14.6183 16.3839 14.3839C16.6183 14.1495 16.75 13.8315 16.75 13.5C16.75 13.1685 16.6183 12.8505 16.3839 12.6161C16.1495 12.3817 15.8315 12.25 15.5 12.25Z" />
+                                    <path
+                                        d="M22.375 4.81249H13.625L10.3375 0.837489C10.2212 0.694097 10.0745 0.578254 9.90812 0.498286C9.7417 0.418318 9.55963 0.37621 9.375 0.374989H3.625C2.80826 0.364962 2.02083 0.678982 1.43512 1.24829C0.849416 1.8176 0.513166 2.59579 0.5 3.41249V18.5875C0.513166 19.4042 0.849416 20.1824 1.43512 20.7517C2.02083 21.321 2.80826 21.635 3.625 21.625H22.375C23.1917 21.635 23.9792 21.321 24.5649 20.7517C25.1506 20.1824 25.4868 19.4042 25.5 18.5875V7.84999C25.4868 7.03329 25.1506 6.2551 24.5649 5.68579C23.9792 5.11648 23.1917 4.80246 22.375 4.81249ZM23 18.5625C22.9953 18.6392 22.9753 18.7142 22.9411 18.783C22.9069 18.8518 22.8593 18.9131 22.801 18.9632C22.7427 19.0133 22.675 19.0512 22.6019 19.0747C22.5287 19.0982 22.4515 19.1068 22.375 19.1H3.625C3.54846 19.1068 3.47132 19.0982 3.39815 19.0747C3.32498 19.0512 3.25726 19.0133 3.199 18.9632C3.14073 18.9131 3.0931 18.8518 3.05892 18.783C3.02474 18.7142 3.00471 18.6392 3 18.5625V3.41249C3.00471 3.33578 3.02474 3.2608 3.05892 3.19197C3.0931 3.12315 3.14073 3.06187 3.199 3.01176C3.25726 2.96165 3.32498 2.92373 3.39815 2.90024C3.47132 2.87675 3.54846 2.86816 3.625 2.87499H8.7875L12.0375 6.84999C12.1538 6.99338 12.3005 7.10922 12.4669 7.18919C12.6333 7.26916 12.8154 7.31127 13 7.31249H22.375C22.4515 7.30566 22.5287 7.31425 22.6019 7.33774C22.675 7.36123 22.7427 7.39915 22.801 7.44926C22.8593 7.49937 22.9069 7.56065 22.9411 7.62948C22.9753 7.6983 22.9953 7.77328 23 7.84999V18.5625Z" />
+                                </svg>
+                            </div>
+                            <button class="popular_container--row1--card--container--box2--button">Visit</button>
+                        </div>
+                    </div>
+                    <div class="popular_container--row1--card">
+                        <div class="popular_container--row1--card--container"></div>
+                        <div class="popular_container--row1--container--card--box1">
+                            <img src="./img/antools-invision.svg" alt="Invision logo">
+                            <div class="popular_container--row1--card--container--box1--brand">
+                                <h3 class="popular_container--row1--card--container--box1--brand--title">Invision</h3>
+                                <p class="popular_container--row1--card--container--box1--brand--subtitle">Free & Paid
+                                </p>
+                            </div>
+                        </div>
+                        <p class="popular_container--row1--card--container--text">Lorem ipsum dolor sit amet,
+                            consectetur
+                            adipiscing elit.</p>
+                        <div class="popular_container--row1--card--container--box2">
+                            <div class="popular_container--row1--card--container--box2--svg">
+                                <div class="popular_container--row1--card--container--box2--svg">
+                                    <div class="popular_container--row1--card--container--box2--svg--background">
+                                        <svg class="popular_container--row1--card--container--box2--svg--background--heart"
+                                            width="26" height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M18.8333 0.25C16.3833 0.25 14.225 1.475 13 3.4C11.775 1.475 9.61667 0.25 7.16667 0.25C3.31667 0.25 0.166672 3.4 0.166672 7.25C0.166672 14.1917 13 21.25 13 21.25C13 21.25 25.8333 14.25 25.8333 7.25C25.8333 3.4 22.6833 0.25 18.8333 0.25Z" />
+                                        </svg>
+                                    </div>
+                                    <svg class="popular_container--row1--card--container--box2--svg--folder" width="26"
+                                        height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M15.5 12.25H14.25V11C14.25 10.6685 14.1183 10.3505 13.8839 10.1161C13.6495 9.8817 13.3315 9.75 13 9.75C12.6685 9.75 12.3505 9.8817 12.1161 10.1161C11.8817 10.3505 11.75 10.6685 11.75 11V12.25H10.5C10.1685 12.25 9.85054 12.3817 9.61612 12.6161C9.3817 12.8505 9.25 13.1685 9.25 13.5C9.25 13.8315 9.3817 14.1495 9.61612 14.3839C9.85054 14.6183 10.1685 14.75 10.5 14.75H11.75V16C11.75 16.3315 11.8817 16.6495 12.1161 16.8839C12.3505 17.1183 12.6685 17.25 13 17.25C13.3315 17.25 13.6495 17.1183 13.8839 16.8839C14.1183 16.6495 14.25 16.3315 14.25 16V14.75H15.5C15.8315 14.75 16.1495 14.6183 16.3839 14.3839C16.6183 14.1495 16.75 13.8315 16.75 13.5C16.75 13.1685 16.6183 12.8505 16.3839 12.6161C16.1495 12.3817 15.8315 12.25 15.5 12.25Z" />
+                                        <path
+                                            d="M22.375 4.81249H13.625L10.3375 0.837489C10.2212 0.694097 10.0745 0.578254 9.90812 0.498286C9.7417 0.418318 9.55963 0.37621 9.375 0.374989H3.625C2.80826 0.364962 2.02083 0.678982 1.43512 1.24829C0.849416 1.8176 0.513166 2.59579 0.5 3.41249V18.5875C0.513166 19.4042 0.849416 20.1824 1.43512 20.7517C2.02083 21.321 2.80826 21.635 3.625 21.625H22.375C23.1917 21.635 23.9792 21.321 24.5649 20.7517C25.1506 20.1824 25.4868 19.4042 25.5 18.5875V7.84999C25.4868 7.03329 25.1506 6.2551 24.5649 5.68579C23.9792 5.11648 23.1917 4.80246 22.375 4.81249ZM23 18.5625C22.9953 18.6392 22.9753 18.7142 22.9411 18.783C22.9069 18.8518 22.8593 18.9131 22.801 18.9632C22.7427 19.0133 22.675 19.0512 22.6019 19.0747C22.5287 19.0982 22.4515 19.1068 22.375 19.1H3.625C3.54846 19.1068 3.47132 19.0982 3.39815 19.0747C3.32498 19.0512 3.25726 19.0133 3.199 18.9632C3.14073 18.9131 3.0931 18.8518 3.05892 18.783C3.02474 18.7142 3.00471 18.6392 3 18.5625V3.41249C3.00471 3.33578 3.02474 3.2608 3.05892 3.19197C3.0931 3.12315 3.14073 3.06187 3.199 3.01176C3.25726 2.96165 3.32498 2.92373 3.39815 2.90024C3.47132 2.87675 3.54846 2.86816 3.625 2.87499H8.7875L12.0375 6.84999C12.1538 6.99338 12.3005 7.10922 12.4669 7.18919C12.6333 7.26916 12.8154 7.31127 13 7.31249H22.375C22.4515 7.30566 22.5287 7.31425 22.6019 7.33774C22.675 7.36123 22.7427 7.39915 22.801 7.44926C22.8593 7.49937 22.9069 7.56065 22.9411 7.62948C22.9753 7.6983 22.9953 7.77328 23 7.84999V18.5625Z" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <button class="popular_container--row1--card--container--box2--button">Visit</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="popular_container--button">Load more</button>
+            </div>
+        </section>
+        <section class="trust">
+            <div class="trust_container">
+                <div class="trust_container--box">
+                    <h3 class="trust_container--box--title">Trusted more than 150+ brand</h3>
+                    <div class="trust_container--box--images">
+                        <img src="./img/antools-microsoft.svg" alt="microsoft logo">
+                        <img src="./img/antools-gogle.svg" alt="gogle logo">
+                        <img src="./img/antools-second-slack.svg" alt="slack logo">
+                        <img src="./img/antools-worldpress.svg" alt="worldpress logo">
                     </div>
                 </div>
             </div>
-            <div class="tools_socialnetworks">
-                <img class="tools_socialnetworks--fasebook" src="./img/antools-fasebook.svg" alt="fasebook logo">
-                <img class="tools_socialnetworks--instagram" src="./img/antools-instagram.svg" alt="instagram logo">
-                <img class="tools_socialnetworks--twiter" src="./img/antools-twiter.svg" alt="twiter logo">
+        </section>
+        <section class="newcomer">
+            <div class="newcomer_container">
+                <div class="newcomer_container--info">
+                    <h3 class="newcomer_container--info--title">Newcomer Tools</h2>
+                        <p class="newcomer_container--info--text">Wow! see the latest update of the most recommended
+                            tools from reliable designers and developers</p>
+                        <button class="newcomer_container--info--button">Explore more</button>
+                </div>
+                <div class="newcomer_container--div">
+                    <div class="newcomer_container--div--card">
+                        <div class="newcomer_container--div--card--container"></div>
+                        <div class="newcomer_container--div--container--card--box1">
+                            <img src="./img/antools-zeplin.svg" alt="Zeplin logo">
+                            <div class="newcomer_container--div--card--container--box1--brand">
+                                <h3 class="newcomer_container--div--card--container--box1--brand--title">Zeplin</h3>
+                                <p class="newcomer_container--div--card--container--box1--brand--subtitle">Free & Paid
+                                </p>
+                            </div>
+                        </div>
+                        <p class="newcomer_container--div--card--container--text">Lorem ipsum dolor sit amet,
+                            consectetur
+                            adipiscing elit.</p>
+                        <div class="popular_container--row1--card--container--box2">
+                            <div class="newcomer_container--div--card--container--box2--svg">
+                                <div class="newcomer_container--div--card--container--box2--svg--background">
+                                    <svg class="newcomer_container--div--card--container--box2--svg--background--heart"
+                                        width="26" height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M18.8333 0.25C16.3833 0.25 14.225 1.475 13 3.4C11.775 1.475 9.61667 0.25 7.16667 0.25C3.31667 0.25 0.166672 3.4 0.166672 7.25C0.166672 14.1917 13 21.25 13 21.25C13 21.25 25.8333 14.25 25.8333 7.25C25.8333 3.4 22.6833 0.25 18.8333 0.25Z" />
+                                    </svg>
+                                </div>
+                                <svg class="newcomer_container--div--card--container--box2--svg--folder" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.5 12.25H14.25V11C14.25 10.6685 14.1183 10.3505 13.8839 10.1161C13.6495 9.8817 13.3315 9.75 13 9.75C12.6685 9.75 12.3505 9.8817 12.1161 10.1161C11.8817 10.3505 11.75 10.6685 11.75 11V12.25H10.5C10.1685 12.25 9.85054 12.3817 9.61612 12.6161C9.3817 12.8505 9.25 13.1685 9.25 13.5C9.25 13.8315 9.3817 14.1495 9.61612 14.3839C9.85054 14.6183 10.1685 14.75 10.5 14.75H11.75V16C11.75 16.3315 11.8817 16.6495 12.1161 16.8839C12.3505 17.1183 12.6685 17.25 13 17.25C13.3315 17.25 13.6495 17.1183 13.8839 16.8839C14.1183 16.6495 14.25 16.3315 14.25 16V14.75H15.5C15.8315 14.75 16.1495 14.6183 16.3839 14.3839C16.6183 14.1495 16.75 13.8315 16.75 13.5C16.75 13.1685 16.6183 12.8505 16.3839 12.6161C16.1495 12.3817 15.8315 12.25 15.5 12.25Z" />
+                                    <path
+                                        d="M22.375 4.81249H13.625L10.3375 0.837489C10.2212 0.694097 10.0745 0.578254 9.90812 0.498286C9.7417 0.418318 9.55963 0.37621 9.375 0.374989H3.625C2.80826 0.364962 2.02083 0.678982 1.43512 1.24829C0.849416 1.8176 0.513166 2.59579 0.5 3.41249V18.5875C0.513166 19.4042 0.849416 20.1824 1.43512 20.7517C2.02083 21.321 2.80826 21.635 3.625 21.625H22.375C23.1917 21.635 23.9792 21.321 24.5649 20.7517C25.1506 20.1824 25.4868 19.4042 25.5 18.5875V7.84999C25.4868 7.03329 25.1506 6.2551 24.5649 5.68579C23.9792 5.11648 23.1917 4.80246 22.375 4.81249ZM23 18.5625C22.9953 18.6392 22.9753 18.7142 22.9411 18.783C22.9069 18.8518 22.8593 18.9131 22.801 18.9632C22.7427 19.0133 22.675 19.0512 22.6019 19.0747C22.5287 19.0982 22.4515 19.1068 22.375 19.1H3.625C3.54846 19.1068 3.47132 19.0982 3.39815 19.0747C3.32498 19.0512 3.25726 19.0133 3.199 18.9632C3.14073 18.9131 3.0931 18.8518 3.05892 18.783C3.02474 18.7142 3.00471 18.6392 3 18.5625V3.41249C3.00471 3.33578 3.02474 3.2608 3.05892 3.19197C3.0931 3.12315 3.14073 3.06187 3.199 3.01176C3.25726 2.96165 3.32498 2.92373 3.39815 2.90024C3.47132 2.87675 3.54846 2.86816 3.625 2.87499H8.7875L12.0375 6.84999C12.1538 6.99338 12.3005 7.10922 12.4669 7.18919C12.6333 7.26916 12.8154 7.31127 13 7.31249H22.375C22.4515 7.30566 22.5287 7.31425 22.6019 7.33774C22.675 7.36123 22.7427 7.39915 22.801 7.44926C22.8593 7.49937 22.9069 7.56065 22.9411 7.62948C22.9753 7.6983 22.9953 7.77328 23 7.84999V18.5625Z" />
+                                </svg>
+                            </div>
+                            <button class="newcomer_container--div--card--container--box2--button">Visit</button>
+                        </div>
+                    </div>
+                    <div class="newcomer_container--div--card">
+                        <div class="newcomer_container--div--card--container">
+
+                        </div>
+                        <div class="newcomer_container--div--container--card--box1">
+                            <img src="./img/antools-phpstorm.svg" alt="PHPStorm logo">
+                            <div class="newcomer_container--div--card--container--box1--brand">
+                                <h3 class="newcomer_container--div--card--container--box1--brand--title">PHPStorm</h3>
+                                <p class="newcomer_container--div--card--container--box1--brand--subtitle">Free</p>
+                            </div>
+                        </div>
+                        <p class="newcomer_container--div--card--container--text">Lorem ipsum dolor sit amet,
+                            consectetur
+                            adipiscing elit.</p>
+                        <div class="popular_container--row1--card--container--box2">
+                            <div class="newcomer_container--div--card--container--box2--svg">
+                                <svg class="newcomer_container--div--card--container--box2--svg--heart" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M18.8333 0.25C16.3833 0.25 14.225 1.475 13 3.4C11.775 1.475 9.61667 0.25 7.16667 0.25C3.31667 0.25 0.166672 3.4 0.166672 7.25C0.166672 14.1917 13 21.25 13 21.25C13 21.25 25.8333 14.25 25.8333 7.25C25.8333 3.4 22.6833 0.25 18.8333 0.25Z" />
+                                </svg>
+                                <svg class="newcomer_container--div--card--container--box2--svg--folder" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.5 12.25H14.25V11C14.25 10.6685 14.1183 10.3505 13.8839 10.1161C13.6495 9.8817 13.3315 9.75 13 9.75C12.6685 9.75 12.3505 9.8817 12.1161 10.1161C11.8817 10.3505 11.75 10.6685 11.75 11V12.25H10.5C10.1685 12.25 9.85054 12.3817 9.61612 12.6161C9.3817 12.8505 9.25 13.1685 9.25 13.5C9.25 13.8315 9.3817 14.1495 9.61612 14.3839C9.85054 14.6183 10.1685 14.75 10.5 14.75H11.75V16C11.75 16.3315 11.8817 16.6495 12.1161 16.8839C12.3505 17.1183 12.6685 17.25 13 17.25C13.3315 17.25 13.6495 17.1183 13.8839 16.8839C14.1183 16.6495 14.25 16.3315 14.25 16V14.75H15.5C15.8315 14.75 16.1495 14.6183 16.3839 14.3839C16.6183 14.1495 16.75 13.8315 16.75 13.5C16.75 13.1685 16.6183 12.8505 16.3839 12.6161C16.1495 12.3817 15.8315 12.25 15.5 12.25Z" />
+                                    <path
+                                        d="M22.375 4.81249H13.625L10.3375 0.837489C10.2212 0.694097 10.0745 0.578254 9.90812 0.498286C9.7417 0.418318 9.55963 0.37621 9.375 0.374989H3.625C2.80826 0.364962 2.02083 0.678982 1.43512 1.24829C0.849416 1.8176 0.513166 2.59579 0.5 3.41249V18.5875C0.513166 19.4042 0.849416 20.1824 1.43512 20.7517C2.02083 21.321 2.80826 21.635 3.625 21.625H22.375C23.1917 21.635 23.9792 21.321 24.5649 20.7517C25.1506 20.1824 25.4868 19.4042 25.5 18.5875V7.84999C25.4868 7.03329 25.1506 6.2551 24.5649 5.68579C23.9792 5.11648 23.1917 4.80246 22.375 4.81249ZM23 18.5625C22.9953 18.6392 22.9753 18.7142 22.9411 18.783C22.9069 18.8518 22.8593 18.9131 22.801 18.9632C22.7427 19.0133 22.675 19.0512 22.6019 19.0747C22.5287 19.0982 22.4515 19.1068 22.375 19.1H3.625C3.54846 19.1068 3.47132 19.0982 3.39815 19.0747C3.32498 19.0512 3.25726 19.0133 3.199 18.9632C3.14073 18.9131 3.0931 18.8518 3.05892 18.783C3.02474 18.7142 3.00471 18.6392 3 18.5625V3.41249C3.00471 3.33578 3.02474 3.2608 3.05892 3.19197C3.0931 3.12315 3.14073 3.06187 3.199 3.01176C3.25726 2.96165 3.32498 2.92373 3.39815 2.90024C3.47132 2.87675 3.54846 2.86816 3.625 2.87499H8.7875L12.0375 6.84999C12.1538 6.99338 12.3005 7.10922 12.4669 7.18919C12.6333 7.26916 12.8154 7.31127 13 7.31249H22.375C22.4515 7.30566 22.5287 7.31425 22.6019 7.33774C22.675 7.36123 22.7427 7.39915 22.801 7.44926C22.8593 7.49937 22.9069 7.56065 22.9411 7.62948C22.9753 7.6983 22.9953 7.77328 23 7.84999V18.5625Z" />
+                                </svg>
+                            </div>
+                            <button class="newcomer_container--div--card--container--box2--button">Visit</button>
+                        </div>
+                    </div>
+                    <div class="newcomer_container--div--card">
+                        <div class="newcomer_container--div--card--container"></div>
+                        <div class="newcomer_container--div--container--card--box1">
+                            <img src="./img/antools-toolbox.svg" alt="Toolbox logo">
+                            <div class="newcomer_container--div--card--container--box1--brand">
+                                <h3 class="newcomer_container--div--card--container--box1--brand--title">Toolbox</h3>
+                                <p class="newcomer_container--div--card--container--box1--brand--subtitle">Free</p>
+                            </div>
+                        </div>
+                        <p class="newcomer_container--div--card--container--text">Lorem ipsum dolor sit amet,
+                            consectetur
+                            adipiscing elit.</p>
+                        <div class="popular_container--row1--card--container--box2">
+                            <div class="newcomer_container--div--card--container--box2--svg">
+                                <svg class="newcomer_container--div--card--container--box2--svg--heart" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M18.8333 0.25C16.3833 0.25 14.225 1.475 13 3.4C11.775 1.475 9.61667 0.25 7.16667 0.25C3.31667 0.25 0.166672 3.4 0.166672 7.25C0.166672 14.1917 13 21.25 13 21.25C13 21.25 25.8333 14.25 25.8333 7.25C25.8333 3.4 22.6833 0.25 18.8333 0.25Z" />
+                                </svg>
+                                <svg class="newcomer_container--div--card--container--box2--svg--folder" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.5 12.25H14.25V11C14.25 10.6685 14.1183 10.3505 13.8839 10.1161C13.6495 9.8817 13.3315 9.75 13 9.75C12.6685 9.75 12.3505 9.8817 12.1161 10.1161C11.8817 10.3505 11.75 10.6685 11.75 11V12.25H10.5C10.1685 12.25 9.85054 12.3817 9.61612 12.6161C9.3817 12.8505 9.25 13.1685 9.25 13.5C9.25 13.8315 9.3817 14.1495 9.61612 14.3839C9.85054 14.6183 10.1685 14.75 10.5 14.75H11.75V16C11.75 16.3315 11.8817 16.6495 12.1161 16.8839C12.3505 17.1183 12.6685 17.25 13 17.25C13.3315 17.25 13.6495 17.1183 13.8839 16.8839C14.1183 16.6495 14.25 16.3315 14.25 16V14.75H15.5C15.8315 14.75 16.1495 14.6183 16.3839 14.3839C16.6183 14.1495 16.75 13.8315 16.75 13.5C16.75 13.1685 16.6183 12.8505 16.3839 12.6161C16.1495 12.3817 15.8315 12.25 15.5 12.25Z" />
+                                    <path
+                                        d="M22.375 4.81249H13.625L10.3375 0.837489C10.2212 0.694097 10.0745 0.578254 9.90812 0.498286C9.7417 0.418318 9.55963 0.37621 9.375 0.374989H3.625C2.80826 0.364962 2.02083 0.678982 1.43512 1.24829C0.849416 1.8176 0.513166 2.59579 0.5 3.41249V18.5875C0.513166 19.4042 0.849416 20.1824 1.43512 20.7517C2.02083 21.321 2.80826 21.635 3.625 21.625H22.375C23.1917 21.635 23.9792 21.321 24.5649 20.7517C25.1506 20.1824 25.4868 19.4042 25.5 18.5875V7.84999C25.4868 7.03329 25.1506 6.2551 24.5649 5.68579C23.9792 5.11648 23.1917 4.80246 22.375 4.81249ZM23 18.5625C22.9953 18.6392 22.9753 18.7142 22.9411 18.783C22.9069 18.8518 22.8593 18.9131 22.801 18.9632C22.7427 19.0133 22.675 19.0512 22.6019 19.0747C22.5287 19.0982 22.4515 19.1068 22.375 19.1H3.625C3.54846 19.1068 3.47132 19.0982 3.39815 19.0747C3.32498 19.0512 3.25726 19.0133 3.199 18.9632C3.14073 18.9131 3.0931 18.8518 3.05892 18.783C3.02474 18.7142 3.00471 18.6392 3 18.5625V3.41249C3.00471 3.33578 3.02474 3.2608 3.05892 3.19197C3.0931 3.12315 3.14073 3.06187 3.199 3.01176C3.25726 2.96165 3.32498 2.92373 3.39815 2.90024C3.47132 2.87675 3.54846 2.86816 3.625 2.87499H8.7875L12.0375 6.84999C12.1538 6.99338 12.3005 7.10922 12.4669 7.18919C12.6333 7.26916 12.8154 7.31127 13 7.31249H22.375C22.4515 7.30566 22.5287 7.31425 22.6019 7.33774C22.675 7.36123 22.7427 7.39915 22.801 7.44926C22.8593 7.49937 22.9069 7.56065 22.9411 7.62948C22.9753 7.6983 22.9953 7.77328 23 7.84999V18.5625Z" />
+                                </svg>
+                            </div>
+                            <button class="newcomer_container--div--card--container--box2--button">Visit</button>
+                        </div>
+                    </div>
+                    <div class="newcomer_container--div--card">
+                        <div class="newcomer_container--div--card--container"></div>
+                        <div class="newcomer_container--div--container--card--box1">
+                            <img src="./img/antools-procreate.svg" alt="Procreate logo">
+                            <div class="newcomer_container--div--card--container--box1--brand">
+                                <h3 class="newcomer_container--div--card--container--box1--brand--title">Procreate</h3>
+                                <p class="newcomer_container--div--card--container--box1--brand--subtitle">Paid</p>
+                            </div>
+                        </div>
+                        <p class="newcomer_container--div--card--container--text">Lorem ipsum dolor sit amet,
+                            consectetur
+                            adipiscing elit.</p>
+                        <div class="popular_container--row1--card--container--box2">
+                            <div class="newcomer_container--div--card--container--box2--svg">
+                                <svg class="newcomer_container--div--card--container--box2--svg--heart" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M18.8333 0.25C16.3833 0.25 14.225 1.475 13 3.4C11.775 1.475 9.61667 0.25 7.16667 0.25C3.31667 0.25 0.166672 3.4 0.166672 7.25C0.166672 14.1917 13 21.25 13 21.25C13 21.25 25.8333 14.25 25.8333 7.25C25.8333 3.4 22.6833 0.25 18.8333 0.25Z" />
+                                </svg>
+                                <svg class="newcomer_container--div--card--container--box2--svg--folder" width="26"
+                                    height="22" viewBox="0 0 26 22" fill="#FFFFFF61" fill-opacity="1"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.5 12.25H14.25V11C14.25 10.6685 14.1183 10.3505 13.8839 10.1161C13.6495 9.8817 13.3315 9.75 13 9.75C12.6685 9.75 12.3505 9.8817 12.1161 10.1161C11.8817 10.3505 11.75 10.6685 11.75 11V12.25H10.5C10.1685 12.25 9.85054 12.3817 9.61612 12.6161C9.3817 12.8505 9.25 13.1685 9.25 13.5C9.25 13.8315 9.3817 14.1495 9.61612 14.3839C9.85054 14.6183 10.1685 14.75 10.5 14.75H11.75V16C11.75 16.3315 11.8817 16.6495 12.1161 16.8839C12.3505 17.1183 12.6685 17.25 13 17.25C13.3315 17.25 13.6495 17.1183 13.8839 16.8839C14.1183 16.6495 14.25 16.3315 14.25 16V14.75H15.5C15.8315 14.75 16.1495 14.6183 16.3839 14.3839C16.6183 14.1495 16.75 13.8315 16.75 13.5C16.75 13.1685 16.6183 12.8505 16.3839 12.6161C16.1495 12.3817 15.8315 12.25 15.5 12.25Z" />
+                                    <path
+                                        d="M22.375 4.81249H13.625L10.3375 0.837489C10.2212 0.694097 10.0745 0.578254 9.90812 0.498286C9.7417 0.418318 9.55963 0.37621 9.375 0.374989H3.625C2.80826 0.364962 2.02083 0.678982 1.43512 1.24829C0.849416 1.8176 0.513166 2.59579 0.5 3.41249V18.5875C0.513166 19.4042 0.849416 20.1824 1.43512 20.7517C2.02083 21.321 2.80826 21.635 3.625 21.625H22.375C23.1917 21.635 23.9792 21.321 24.5649 20.7517C25.1506 20.1824 25.4868 19.4042 25.5 18.5875V7.84999C25.4868 7.03329 25.1506 6.2551 24.5649 5.68579C23.9792 5.11648 23.1917 4.80246 22.375 4.81249ZM23 18.5625C22.9953 18.6392 22.9753 18.7142 22.9411 18.783C22.9069 18.8518 22.8593 18.9131 22.801 18.9632C22.7427 19.0133 22.675 19.0512 22.6019 19.0747C22.5287 19.0982 22.4515 19.1068 22.375 19.1H3.625C3.54846 19.1068 3.47132 19.0982 3.39815 19.0747C3.32498 19.0512 3.25726 19.0133 3.199 18.9632C3.14073 18.9131 3.0931 18.8518 3.05892 18.783C3.02474 18.7142 3.00471 18.6392 3 18.5625V3.41249C3.00471 3.33578 3.02474 3.2608 3.05892 3.19197C3.0931 3.12315 3.14073 3.06187 3.199 3.01176C3.25726 2.96165 3.32498 2.92373 3.39815 2.90024C3.47132 2.87675 3.54846 2.86816 3.625 2.87499H8.7875L12.0375 6.84999C12.1538 6.99338 12.3005 7.10922 12.4669 7.18919C12.6333 7.26916 12.8154 7.31127 13 7.31249H22.375C22.4515 7.30566 22.5287 7.31425 22.6019 7.33774C22.675 7.36123 22.7427 7.39915 22.801 7.44926C22.8593 7.49937 22.9069 7.56065 22.9411 7.62948C22.9753 7.6983 22.9953 7.77328 23 7.84999V18.5625Z" />
+                                </svg>
+                            </div>
+                            <button class="newcomer_container--div--card--container--box2--button">Visit</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="manager">
+            <div class="manager_container">
+                <div class="manager_container--slider">
+                    <img src="./img/antools-left.svg" alt="previos page">
+                    <img class="manager_container--slider--man" src="./img/antools-manager.png" alt="Ronald Richards">
+                    <div class="manager_container--slider--info">
+                        <h2 class="manager_container--slider--info--quotes">“</h2>
+                        <p class="manager_container--slider--info--text">Incididunt cillum do sint sint enim ullamco id
+                            deserunt mollit qui reprehenderit do.
+                            Velit ex tempor cillum ad sint occaecat. Do nulla velit labore occaecat do deserunt Lorem
+                            magna officia incididunt consectetur amet. Sunt consectetur veniam minim ex commodo sint
+                            non. Occaecat aute officia excepteur non laboris id qui ad.</p>
+                    </div>
+                    <img src="./img/antools-right.svg" alt="next page">
+                </div>
+                <div class="manager_container--lines">
+                    <img src="./img/antools-smallline.svg" alt="order">
+                    <img src="./img/antools-bigline.svg" alt="order">
+                    <img src="./img/antools-smallline.svg" alt="order">
+                </div>
+            </div>
+        </section>
+        <section class="become">
+            <div class="become_container">
+                <div class="become_container--info">
+                    <h2 class="become_container--info--title">Become a contributor?</h2>
+                    <p class="become_container--info--subtitle">Join us and get tips & tricks to become a great Designer
+                        and
+                        Developer</p>
+                </div>
+                <div class="become_container--search">
+                    <div class="become_container--search--div">
+                        <input class="become_container--search--div--input" type="text"
+                            placeholder="Enter your email...">
+                        <button class="become_container--search--div--button">Join Us</button>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
+    <footer class="footer">
+        <div class="footer_container">
+            <div class="footer_container--info">
+                <img class="footer_container--info--img" src="./img/antols-logo2.svg" alt="antools logo">
+                <h3 class="footer_container--info--title">Copyright 2021. Antools</h3>
+                <p class="footer_container--info--text">Antool is a web collection of information on paid or free Design
+                    and Development tools</p>
+            </div>
+            <div class="footer_container--list">
+                <div class="footer_container--list--wariant">
+                    <h3 class="footer_container--list--wariant--title">Contact Us</h3>
+                    <ul class="footer_container--list--wariant--ul">
+                        <li class="footer_container--list--wariant--ul--li">+621987463</li>
+                        <li class="footer_container--list--wariant--ul--li">M Building, No.10 A</li>
+                        <li class="footer_container--list--wariant--ul--li">antools@awesome.com</li>
+                    </ul>
+                </div>
+                <div class="footer_container--list--wariant">
+                    <h3 class="footer_container--list--wariant--title">Categories</h3>
+                    <ul class="footer_container--list--wariant--ul">
+                        <li class="footer_container--list--wariant--ul--li">Design</li>
+                        <li class="footer_container--list--wariant--ul--li">Development</li>
+                    </ul>
+                </div>
+                <div class="footer_container--list--wariant">
+                    <h3 class="footer_container--list--wariant--title">Company Info</h3>
+                    <ul class="footer_container--list--wariant--ul">
+                        <li class="footer_container--list--wariant--ul--li">About Us</li>
+                        <li class="footer_container--list--wariant--ul--li">Our Partners</li>
+                        <li class="footer_container--list--wariant--ul--li">Blog</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
 </body>
+
 
 </html>
